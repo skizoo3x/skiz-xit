@@ -1,6 +1,10 @@
 {
-  "hwids": [],
-  "discordIds": [],
+  "hwids": [
+    "21216fc0-cb12-4697-bddd-a89bcdd1de87"
+  ],
+  "discordIds": [
+    "604248421297291265"
+  ],
   "panelUsers": [],
-  "updated": "2026-12-01T18:56:05.852Z"
+  "updated": "2026-12-01T20:52:25.030Z"
 }
